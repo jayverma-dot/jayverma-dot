@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/network-banner.gif" width="100%" alt="Charani Beemanapally — Network Engineer. Animated illustrative network topology with data packets flowing between core, access, cloud, security and automation nodes." />
+  <img src="assets/network-hero.gif" width="100%" alt="Charani Beemanapally — Network Engineer. Animated illustrative network topology with data packets flowing between core, access, cloud, security and automation nodes." />
 </p>
 
 <h1 align="center">Hi, I'm Charani Beemanapally 👋</h1>
@@ -13,6 +13,10 @@
 
 ---
 
+<p align="center">
+  <a href="#-about-me">About</a> · <a href="#-career-highlights">Impact</a> · <a href="#-technical-toolbox">Skills</a> · <a href="#-professional-journey">Experience</a> · <a href="#-featured-projects">Projects</a>
+</p>
+
 ## 🌐 About me
 
 I'm a Network Engineer with **4+ years of combined experience** in enterprise networking, cloud infrastructure and IT systems administration. I focus on building secure, scalable and highly available infrastructure that helps organizations maintain reliable connectivity and reduce operational complexity.
@@ -25,9 +29,11 @@ My work spans Cisco and Juniper routing and switching, high-availability network
 - ⚙️ Automation: repeatable configurations, device health checks and compliance validation.
 - 📈 Operations: proactive monitoring, root cause analysis and service reliability.
 
+<p align="center"><img src="assets/terminal.gif" width="100%" alt="Animated illustrative terminal showing my networking, automation, monitoring and validation toolchains." /></p>
+
 ## 📊 Career highlights
 
-<p align="center"><img src="assets/career-highlights.png" width="100%" alt="4+ years of experience, 100+ network devices, 99.9% availability and 35% less manual administrative effort." /></p>
+<p align="center"><img src="assets/impact-counters.gif" width="100%" alt="4+ years of experience, 100+ network devices, 99.9% availability and 35% less manual administrative effort." /></p>
 
 | Network reliability | Operational efficiency | Security & quality |
 | :--- | :--- | :--- |
@@ -68,6 +74,8 @@ My work spans Cisco and Juniper routing and switching, high-availability network
 | IT operations | ServiceNow, TeamDynamix, Git, GitHub, Jira, incident/change management, SLAs, documentation and vendor coordination |
 
 </details>
+
+<p align="center"><img src="assets/packet-journey.gif" width="100%" alt="Conceptual animated packet journey through access, core, security and cloud layers." /></p>
 
 ## 💼 Professional journey
 
@@ -116,6 +124,8 @@ My work spans Cisco and Juniper routing and switching, high-availability network
 
 ### 01 / Network Infrastructure Test Automation Framework
 
+<p align="center"><img src="assets/project-testing.gif" width="100%" alt="Animated testing workflow: 45+ tests, device simulation, API validation and 18 defects found." /></p>
+
 **Objective:** Improve repeatability and coverage of network regression testing before production deployment.
 
 **Approach:** Built Python and Robot Framework tests for routing, VLAN, DNS, DHCP and connectivity; used C/C++ utilities to simulate device responses; validated REST APIs, configuration changes and failure recovery across six regression cycles.
@@ -126,6 +136,8 @@ My work spans Cisco and Juniper routing and switching, high-availability network
 `Python` · `Robot Framework` · `C/C++` · `REST APIs` · `Network Testing`
 
 ### 02 / Endpoint Compliance & Software Deployment Optimization
+
+<p align="center"><img src="assets/project-endpoint.gif" width="100%" alt="Animated endpoint workflow: enrollment, policy, deployment and monitoring, 88% to 96% compliance." /></p>
 
 **Objective:** Improve endpoint compliance and simplify application deployment through centralized management.
 
@@ -138,7 +150,7 @@ Recurring support tickets decreased by **19%**.
 
 `Intune` · `Entra ID` · `SCCM/MECM` · `ServiceNow` · `Conditional Access`
 
-> Project descriptions reflect my résumé. Source repositories are not linked because public repository URLs have not been provided.
+> Project descriptions and metrics reflect my résumé. Animations are illustrative, not live system telemetry.
 
 ## 🎓 Education & credentials
 
