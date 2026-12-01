@@ -1,436 +1,174 @@
-
-<div align="center">
-
-<img src="https://drive.google.com/uc?export=view&id=1npzubOoZRn5DFknaMJQQ4hmPSTsthmec" alt="Bhavya Pidikiti | AI Data Engineer | Cloud Data Engineering" width="100%" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/bhavya-pidikiti/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:bhavya@myworkgmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/Location-USA-00C9A7?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Experience-5%2B_Years-7C3AED?style=for-the-badge" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Scalable+Cloud+Data+Platforms;Engineering+Reliable+ETL+%26+ELT+Pipelines;Powering+AI+with+RAG+%26+Vector+Search;Transforming+Raw+Data+into+Intelligence" alt="Animated developer introduction" />
-
-### ☁️ Cloud Data Engineering • ⚡ Distributed Processing • 🧠 AI Infrastructure
-
-*Building reliable data platforms that turn complex information into intelligent decisions.*
-
-</div>
-
----
-
-## 👩‍💻 About Me
-
-```python
-class AIDataEngineer:
-    def __init__(self):
-        self.name = "Bhavya Pidikiti"
-        self.role = "AI Data Engineer"
-        self.experience = "5+ Years"
-        self.location = "USA"
-
-        self.languages = ["Python", "SQL", "T-SQL"]
-
-        self.cloud = {
-            "GCP": ["BigQuery", "GCS", "Cloud Composer"],
-            "Azure": ["Synapse", "Azure Functions", "Azure DevOps"],
-            "AWS": ["S3", "Glue", "Redshift", "EMR"]
-        }
-
-        self.data_engineering = [
-            "Apache Spark", "PySpark", "Databricks",
-            "Snowflake", "Apache Airflow", "dbt",
-            "Kafka", "Delta Lake"
-        ]
-
-        self.ai_infrastructure = [
-            "RAG", "Vector Embeddings",
-            "Semantic Search", "LangChain",
-            "LlamaIndex", "Vector Databases"
-        ]
-
-    def mission(self):
-        return (
-            "Build scalable, reliable, AI-ready "
-            "enterprise data platforms."
-        )
-```
-
-I am an **AI Data Engineer with 5+ years of experience** designing cloud data platforms, distributed processing systems, enterprise warehouses, and production-oriented AI infrastructure.
-
-My expertise spans **GCP, Azure, AWS, Python, SQL, Apache Spark, PySpark, Databricks, Snowflake, BigQuery, and Apache Airflow**.
-
-I specialize in:
-
-- Designing high-throughput ETL/ELT pipelines
-- Building medallion architecture data lakes
-- Developing batch and streaming data workflows
-- Implementing Retrieval-Augmented Generation (RAG) data infrastructure
-- Optimizing distributed processing and SQL performance
-- Automating data validation, governance, and CI/CD
-- Delivering analytics-ready datasets for enterprise decision-making
-
----
-
-## 📊 Engineering Impact
-
-<div align="center">
-
-| ⚡ Performance | 📡 Streaming | 🛡️ Reliability | 🧠 AI Retrieval |
-|:---:|:---:|:---:|:---:|
-| **3× Faster** | **18% Lower** | **32% Fewer** | **12% Better** |
-| SQL Execution | Processing Latency | Support Tickets | Retrieval Precision |
-
-<br/>
-
-| Metric | Achievement |
-|---|---|
-| 🚀 Data Processing | Reduced weekly pipeline processing time by 15% |
-| 🔎 AI Search | Supported retrieval portals handling 5K queries |
-| 🧹 Data Quality | Saved 8 manual validation hours weekly |
-| 📊 Data Reliability | Improved dataset reliability by 25% |
-| 🏗️ Data Warehousing | Reduced retrieval latency by 18% |
-| 💰 Inventory Optimization | Reduced excess inventory holding costs by 18% |
-
-</div>
-
----
-
-## 🏗️ Cloud Data Engineering Architecture
-
-<div align="center">
-
-```mermaid
-flowchart TD
-    A["Enterprise Data Sources"] --> B["Ingestion Layer"]
-    B --> C["Apache Kafka / Airflow"]
-    C --> D["Bronze Layer - Raw Data"]
-    D --> E["Silver Layer - Validated Data"]
-    E --> F["Gold Layer - Curated Data"]
-
-    F --> G["Snowflake / BigQuery"]
-    F --> H["Feature Engineering"]
-    F --> I["Embedding Pipelines"]
-
-    G --> J["Business Intelligence"]
-    H --> K["Machine Learning"]
-    I --> L["Vector Database"]
-    L --> M["RAG / Semantic Search"]
-
-    style A fill:#172554,color:#fff,stroke:#38bdf8
-    style C fill:#164e63,color:#fff,stroke:#22d3ee
-    style D fill:#92400e,color:#fff
-    style E fill:#1d4ed8,color:#fff
-    style F fill:#a16207,color:#fff
-    style L fill:#6d28d9,color:#fff
-    style M fill:#065f46,color:#fff
-```
-
-*From enterprise data ingestion to analytics-ready datasets and AI-powered retrieval.*
-
-</div>
-
----
-
-## 🛠️ Technical Arsenal
-
-### 🐍 Programming & Big Data
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,postgres,docker,git,github&theme=dark" />
+<p align="center">
+  <img src="assets/network-banner.gif" width="100%" alt="Charani Beemanapally — Network Engineer. Animated illustrative network topology with data packets flowing between core, access, cloud, security and automation nodes." />
 </p>
 
-![SQL](https://img.shields.io/badge/SQL-Advanced-4479A1?style=for-the-badge)
-![PySpark](https://img.shields.io/badge/PySpark-Distributed_Processing-E25A1C?style=for-the-badge)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Parquet](https://img.shields.io/badge/Apache_Parquet-Data_Format-38BDF8?style=for-the-badge)
-
-### ☁️ Cloud Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp&theme=dark" />
+<h1 align="center">Hi, I'm Charani Beemanapally 👋</h1>
+<p align="center"><strong>Network Engineer · Cloud Infrastructure · Network Security · Automation</strong></p>
+<p align="center">
+  <a href="https://applywizz-charanibeemanpally-32028.vercel.app"><img src="https://img.shields.io/badge/Portfolio-087D85?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/charani-b-32b0b7304"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:charani@myworkgmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Azure Synapse](https://img.shields.io/badge/Azure_Synapse-0078D4?style=for-the-badge)
-![AWS Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge)
-![Amazon Redshift](https://img.shields.io/badge/Amazon_Redshift-8C4FFF?style=for-the-badge)
-![Cloud Composer](https://img.shields.io/badge/Cloud_Composer-4285F4?style=for-the-badge)
-
-### 🔄 Data Engineering & Orchestration
-
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=for-the-badge)
-
-### 🧠 AI Data Infrastructure & LLMOps
-
-![RAG](https://img.shields.io/badge/RAG-Pipelines-7C3AED?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-Vector_Retrieval-9333EA?style=for-the-badge)
-![Vector Databases](https://img.shields.io/badge/Vector_Databases-0EA5E9?style=for-the-badge)
-![Semantic Search](https://img.shields.io/badge/Semantic_Search-14B8A6?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Vector_Embeddings-6366F1?style=for-the-badge)
-
-### ⚙️ DevOps, Data Quality & CI/CD
-
-![GitLab](https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Data Contracts](https://img.shields.io/badge/Data_Contracts-334155?style=for-the-badge)
-![Data Governance](https://img.shields.io/badge/Data_Governance-0F766E?style=for-the-badge)
+<p align="center">📍 United States &nbsp; · &nbsp; Cisco CCNA &nbsp; · &nbsp; M.S. Electrical and Computer Engineering</p>
 
 ---
 
-## 💼 Professional Experience
+## 🌐 About me
 
-### 🎓 AI Data Engineer | Penn State University
+I'm a Network Engineer with **4+ years of combined experience** in enterprise networking, cloud infrastructure and IT systems administration. I focus on building secure, scalable and highly available infrastructure that helps organizations maintain reliable connectivity and reduce operational complexity.
 
-**USA | May 2025 – Present**
+My work spans Cisco and Juniper routing and switching, high-availability network design, enterprise firewalls, hybrid AWS/Azure networking, and infrastructure automation with Python, Ansible and Terraform. I bring a foundation in systems and endpoint administration alongside hands-on experience in production incident resolution, capacity planning and infrastructure modernization.
 
-- Optimized PySpark pipelines processing student and research text logs, automating Delta Lake ETL stages and feeding embeddings into RAG frameworks, reducing weekly processing time by **15%**.
-- Engineered distributed SQL and ETL pipelines for campus feedback retrieval, improving retrieval precision by **12%** and supporting search portals handling **5K queries**.
-- Built Python and Spark workflows transforming interaction logs into medallion architecture datasets for semantic search and academic advisory applications.
-- Migrated legacy relational databases into a centralized PostgreSQL warehouse using Apache Airflow, supporting a **10-person research analytics team**.
-- Implemented multi-layer validation across campus surveys and audio transcripts, saving **8 manual hours weekly**.
-- Collaborated with machine learning researchers on data contracts and GitLab CI/CD routines for reliable AI data workflows.
+- 🔧 Enterprise networking: BGP, OSPF, SD-WAN, VXLAN and EVPN.
+- 🛡️ Security: firewall policies, segmentation, identity-based access and VPNs.
+- ☁️ Cloud: AWS and Azure hybrid connectivity and load balancing.
+- ⚙️ Automation: repeatable configurations, device health checks and compliance validation.
+- 📈 Operations: proactive monitoring, root cause analysis and service reliability.
 
-**Core Technologies:** Python, PySpark, SQL, Delta Lake, Apache Airflow, PostgreSQL, RAG, Vector Embeddings, GitLab CI/CD.
+## 📊 Career highlights
 
----
+<p align="center"><img src="assets/career-highlights.png" width="100%" alt="4+ years of experience, 100+ network devices, 99.9% availability and 35% less manual administrative effort." /></p>
 
-### 🛒 Data/AI Engineer | The Kroger Co.
+| Network reliability | Operational efficiency | Security & quality |
+| :--- | :--- | :--- |
+| **25%** faster convergence | **20%** lower MTTR | **50+** firewall and ACL policies reviewed |
+| **15%** lower hybrid network latency | **5 hours** saved weekly through scripting | **45+** automated network test cases |
+| **20%** fewer recurring network incidents at HCLTech | **31%** less manual deployment effort in endpoint project | **88% → 96%** endpoint compliance |
 
-**USA | Aug 2024 – Apr 2025**
+*Figures are drawn from my professional experience and projects, not live GitHub or network statistics.*
 
-- Built Databricks and Apache Spark ETL workflows processing inventory data for 84.51° analytics models and standardized feature tables.
-- Developed Kafka streams capturing Point of Sale transactions for the Kroger Plus loyalty program, reducing processing latency by **18%**.
-- Migrated Hadoop data into Google Cloud Storage and BigQuery, orchestrating workloads with Cloud Composer.
-- Engineered reusable e-commerce dimensional models using dbt, SQL macros, and standardized transformation logic.
-- Integrated schema validation into GitLab CI/CD pipelines, reducing monthly data support tickets by **32%**.
-- Delivered curated Snowflake views supporting merchandising dashboards and predictive feature stores.
+<p align="center"><img src="assets/signal-flow.gif" width="100%" alt="Animated network signal divider" /></p>
 
-**Core Technologies:** Apache Spark, Databricks, Kafka, GCP, BigQuery, Cloud Composer, Snowflake, dbt, GitLab CI/CD.
+## 🛠️ Technical toolbox
 
----
+### Routing, switching & network infrastructure
 
-### ☁️ Data Engineer | Microsoft
+![Cisco](https://img.shields.io/badge/Cisco-087D85?style=flat-square&logo=cisco&logoColor=white) ![Juniper](https://img.shields.io/badge/Juniper-334155?style=flat-square) ![BGP](https://img.shields.io/badge/BGP-0F766E?style=flat-square) ![OSPF](https://img.shields.io/badge/OSPF-0F766E?style=flat-square) ![SD--WAN](https://img.shields.io/badge/SD--WAN-0F766E?style=flat-square) ![VXLAN](https://img.shields.io/badge/VXLAN-0F766E?style=flat-square) ![EVPN](https://img.shields.io/badge/EVPN-0F766E?style=flat-square)
 
-**India | Jun 2021 – Aug 2023**
+### Cloud, automation & testing
 
-- Engineered enterprise ingestion pipelines integrating relational and NoSQL systems into centralized cloud data lakes.
-- Optimized Azure Synapse and distributed Spark processing workloads, accelerating SQL execution by **3×**.
-- Developed Python preprocessing and validation workflows improving dataset reliability by **25%**.
-- Designed dimensional models and star-schema warehouses, reducing retrieval latency by **18%**.
-- Built Power BI dashboards enabling **20+ stakeholders** to monitor operational KPIs.
-- Automated serverless processing and deployment workflows through Azure DevOps CI/CD.
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Robot Framework](https://img.shields.io/badge/Robot_Framework-334155?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-2563EB?style=flat-square)
 
-**Core Technologies:** Python, SQL, Azure Synapse, Apache Spark, Power BI, Azure DevOps, Data Warehousing.
+### Security, monitoring & systems
 
----
+![Palo Alto](https://img.shields.io/badge/Palo_Alto-F04E23?style=flat-square) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![SolarWinds](https://img.shields.io/badge/SolarWinds-334155?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 📊 Data Analyst Intern | Microsoft
+<details>
+<summary><strong>Explore my complete technical skillset</strong></summary>
 
-**India | Jun 2020 – May 2021**
+| Domain | Technologies |
+| :--- | :--- |
+| Routing & switching | BGP, OSPF, EIGRP, HSRP, VRRP, EtherChannel/LACP, MPLS, QoS, VRF, TCP/IP, IPv4/IPv6, VLANs, STP/RSTP, subnetting |
+| Infrastructure | Cisco Catalyst 3650/9300/9350, Nexus 5K/7K/9K, IOS, Juniper MX/QFX, Meraki, SD-WAN, wireless, VXLAN, EVPN, DNS, DHCP |
+| Network security | Palo Alto, FortiGate, Cisco ASA, Cisco ISE, AAA/RADIUS, NAC, ACL, NAT/PAT, VPN, segmentation |
+| Cloud | AWS VPC, EC2, ELB, CloudWatch; Azure VMs, Load Balancer, Monitor; hybrid networking |
+| Automation & testing | Python, Ansible, Terraform, PowerShell, REST APIs, Robot Framework, C/C++, configuration management |
+| Observability | SolarWinds, Wireshark, tcpdump, SNMP, SSH, CLI, packet capture, log analysis, RCA, capacity planning |
+| Systems & identity | Windows Server 2019, Linux/Unix, Active Directory, Entra ID, Intune, SCCM/MECM, IAM, RBAC, MFA, SSO, PIM, Group Policy |
+| IT operations | ServiceNow, TeamDynamix, Git, GitHub, Jira, incident/change management, SLAs, documentation and vendor coordination |
 
-- Prepared and optimized SQL datasets in Azure Databricks for analytics deliverables across **3 active accounts**.
-- Validated enterprise ETL migration tasks, identifying **12 recurring mapping discrepancies** and improving data accuracy by **14%**.
-- Collaborated on **6 Power BI dashboards** and maintained technical documentation supporting enterprise reporting.
+</details>
 
-**Core Technologies:** SQL, Azure Databricks, Power BI, ETL Validation, Data Modeling.
+## 💼 Professional journey
 
----
+| Organization | Role | Period |
+| :--- | :--- | :--- |
+| **L3Harris Technologies** · USA | Network Engineer | Feb 2026 – Present |
+| **Vaspire Technology Inc.** · USA | Network Engineer | Jul 2025 – Dec 2025 |
+| **HCLTech** · India | Network Administrator | Jan 2022 – Dec 2023 |
+| **Sysnet Global Technologies** · India | L1 Desktop Support Engineer | May 2020 – Nov 2021 |
 
-## 🚀 Featured Projects
+<details>
+<summary><strong>L3Harris Technologies — Enterprise networking, modernization & automation</strong></summary>
 
-### 🛡️ Real-Time Fraud Detection & Transaction Risk Scoring
+- Optimized performance across 100+ devices, supporting 99.9% infrastructure availability.
+- Improved convergence by 25% through BGP, OSPF, VRF, HSRP and VRRP configuration optimization.
+- Reduced manual administration by 35% with Python, Ansible and Terraform automation.
+- Coordinated critical incident resolution, firewall policy reviews and modernization across 20+ Cisco and Juniper devices.
 
-**Python | Kafka | PySpark | AWS Lambda | Redshift | SageMaker**
+</details>
+<details>
+<summary><strong>Vaspire Technology Inc. — Hybrid connectivity & infrastructure delivery</strong></summary>
 
-Developed a streaming fraud-detection architecture integrating transaction feature engineering, anomaly detection, and automated risk alerts.
+- Standardized switching configurations across 30+ Cisco devices.
+- Reduced hybrid network latency by 15% through SD-WAN, QoS and cloud load balancing.
+- Resolved 60+ incidents and executed 15+ infrastructure upgrades and firewall changes.
 
-**Key capabilities:**
-- Transaction velocity analysis
-- Geolocation mismatch detection
-- Spending pattern deviation analysis
-- SageMaker-hosted anomaly detection
-- Automated AWS Lambda risk alerts
+</details>
+<details>
+<summary><strong>HCLTech — Network administration & systems operations</strong></summary>
 
-**Impact:** Estimated **25% reduction in fraudulent exposure** through automated transaction risk monitoring.
+- Administered 80+ network devices and configured services across 15+ segments.
+- Reduced recurring network incidents by 20% through SNMP monitoring and centralized logging.
+- Supported 300+ enterprise users in Windows Server and Active Directory environments; saved approximately 5 hours weekly with scripting and standardization.
 
-```mermaid
-flowchart LR
-    A["Transactions"] --> B["Kafka"]
-    B --> C["PySpark"]
-    C --> D["SageMaker"]
-    D --> E{"Risk Score"}
-    E -->|High Risk| F["Lambda Alert"]
-    E -->|Normal| G["Continue Processing"]
-    C --> H["Amazon Redshift"]
-```
+</details>
+<details>
+<summary><strong>Sysnet Global Technologies — IT support & endpoint reliability</strong></summary>
 
----
+- Diagnosed 120+ monthly tickets while maintaining 95% SLA compliance.
+- Supported Active Directory and workstation configurations for 200+ users.
+- Maintained 100+ workstations through updates, software installation and patching.
 
-### 📦 Multi-Vendor Retail Supply Chain & Inventory Optimization
+</details>
 
-**Python | Snowflake | dbt | Apache Airflow | Tableau**
+## 🚀 Featured projects
 
-Designed an automated inventory synchronization platform integrating multi-warehouse stock levels, vendor fulfillment logs, and shipping information.
+### 01 / Network Infrastructure Test Automation Framework
 
-**Key capabilities:**
-- Multi-source inventory integration
-- Snowflake cloud warehousing
-- Automated Airflow orchestration
-- Modular dbt transformation models
-- Dynamic safety stock calculations
-- Tableau-based inventory analytics
+**Objective:** Improve repeatability and coverage of network regression testing before production deployment.
 
-**Impact:** Contributed to an **18% reduction in excess inventory holding costs**.
+**Approach:** Built Python and Robot Framework tests for routing, VLAN, DNS, DHCP and connectivity; used C/C++ utilities to simulate device responses; validated REST APIs, configuration changes and failure recovery across six regression cycles.
 
-```mermaid
-flowchart LR
-    A["Warehouse Data"] --> D["Airflow"]
-    B["Vendor Logs"] --> D
-    C["Shipping Data"] --> D
-    D --> E["Snowflake"]
-    E --> F["dbt Models"]
-    F --> G["Inventory KPIs"]
-    G --> H["Tableau"]
-```
+| 45+ automated tests | 30% less manual testing | 24% more test coverage | 18 defects detected |
+| :---: | :---: | :---: | :---: |
 
----
+`Python` · `Robot Framework` · `C/C++` · `REST APIs` · `Network Testing`
 
-## 🎓 Education
+### 02 / Endpoint Compliance & Software Deployment Optimization
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Objective:** Improve endpoint compliance and simplify application deployment through centralized management.
 
-### 🎓 University of Cincinnati
+**Approach:** Applied Microsoft Intune policies, Entra ID groups and Conditional Access; streamlined deployment with SCCM/MECM and Azure assignments; consolidated ServiceNow reporting, sign-in logs and diagnostics.
 
-**Master of Science in Information Systems**
+| 350+ endpoints | 88% → 96% compliance | 31% less manual effort | 22% fewer failed installations |
+| :---: | :---: | :---: | :---: |
 
-📍 Cincinnati, Ohio
+Recurring support tickets decreased by **19%**.
 
-📅 Aug 2023 – May 2025
+`Intune` · `Entra ID` · `SCCM/MECM` · `ServiceNow` · `Conditional Access`
 
-</td>
-<td width="50%" valign="top">
+> Project descriptions reflect my résumé. Source repositories are not linked because public repository URLs have not been provided.
 
-### 🎓 GITAM University
+## 🎓 Education & credentials
 
-**Bachelor's in Information Technology**
+**M.S. in Electrical and Computer Engineering**  
+University at Albany — State University of New York | Jan 2024 – Dec 2025
 
-📍 Visakhapatnam, Andhra Pradesh
+**B.Tech. in Electronics and Communications Engineering**  
+Vardhaman College of Engineering | Jun 2019 – May 2022
 
-📅 Jul 2017 – Jul 2021
+**Certification:** Cisco Certified Network Associate (CCNA) — Cisco
 
-</td>
-</tr>
-</table>
+<details>
+<summary><strong>Additional professional learning — Coursera</strong></summary>
 
----
+- MD-102: Endpoint Administrator Specialization
+- Network Automation Engineering Fundamentals Specialization
+- Google IT Automation with Python Professional Certificate
+- Real-Time Embedded Systems Specialization
+- Introduction to Embedded Systems Software and Development Environments
 
-## 🏆 Certifications & Training
+</details>
 
-<div align="center">
+## 🤝 Let's connect
 
-<img src="https://img.shields.io/badge/Microsoft_Certified-Azure_Data_Engineer_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+I'm interested in opportunities across enterprise networking, network infrastructure, cloud networking, security and automation. Explore my portfolio for a more detailed look at my background and project experience.
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Google-Data_Analytics_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-
-</div>
-
----
-
-## 🎯 Engineering Philosophy
-
-```yaml
-engineering_principles:
-  scalability:
-    - Distributed processing
-    - Modular data architecture
-    - Cloud-native infrastructure
-
-  reliability:
-    - Automated validation
-    - Schema enforcement
-    - Data contracts
-    - CI/CD integration
-
-  performance:
-    - Query optimization
-    - Partitioning strategies
-    - Efficient orchestration
-
-  ai_readiness:
-    - Clean and curated datasets
-    - Vector embedding pipelines
-    - Semantic retrieval
-    - RAG integration
-
-  business_value:
-    - Analytics-ready datasets
-    - Reliable decision support
-    - Measurable operational impact
-```
-
----
-
-## 📈 GitHub Analytics
-
-<!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub username. -->
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" width="95%" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-### Building Scalable Data Platforms. Powering Intelligent Applications.
-
-
-<a href="https://www.linkedin.com/in/bhavya-pidikiti/">
-  <img src="https://img.shields.io/badge/LinkedIn-Bhavya_Pidikiti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:bhavya@myworkgmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's_Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**"Reliable data engineering is the foundation of intelligent systems."**
-
-⭐ **From Raw Data → Reliable Pipelines → AI-Ready Intelligence**
-
-</div>
+<p align="center">
+  <a href="https://applywizz-charanibeemanpally-32028.vercel.app"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/charani-b-32b0b7304"><strong>Connect on LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:charani@myworkgmail.com"><strong>Send me an email</strong></a>
+</p>
+<p align="center"><img src="assets/signal-flow.gif" width="100%" alt="Animated network signal divider" /></p>
+<p align="center"><em>Reliable networks. Resilient systems. Continuous improvement.</em></p>
