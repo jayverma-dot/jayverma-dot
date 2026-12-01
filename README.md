@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C45%3A2563EB%2C100%3A7C3AED&amp;height=240&amp;section=header&amp;text=CHARANI%20BEEMANAPALLY&amp;fontSize=43&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Network%20Engineer%20%7C%20Enterprise%20Networking%20%7C%20Cloud%20%26%20Automation&amp;descAlignY=57&amp;descSize=17" width="100%" alt="Charani Beemanapally banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C45%3A2563EB%2C100%3A7C3AED&amp;height=240&amp;section=header&amp;text=CHARANI%20BEEMANAPALLY&amp;fontSize=43&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Network%20Engineer%20%7C%20Enterprise%20Networking%20%7C%20Cloud%20and%20Automation&amp;descAlignY=57&amp;descSize=17" width="100%" alt="Charani Beemanapally banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Cisco%20%26%20Juniper%20%7C%20BGP%20%7C%20OSPF%20%7C%20SD-WAN%3BNetwork%20Security%20%7C%20Palo%20Alto%20%7C%20Fortinet%3BAWS%20%26%20Azure%20%7C%20Hybrid%20Cloud%20Connectivity%3BPython%20%7C%20Ansible%20%7C%20Terraform%20%7C%20Network%20Automation" alt="Animated network engineering technology highlights" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Cisco%20and%20Juniper%20%7C%20BGP%20%7C%20OSPF%20%7C%20SD-WAN%3BNetwork%20Security%20%7C%20Palo%20Alto%20%7C%20Fortinet%3BAWS%20and%20Azure%20%7C%20Hybrid%20Cloud%20Connectivity%3BPython%20%7C%20Ansible%20%7C%20Terraform%20%7C%20Network%20Automation" alt="Animated network engineering technology highlights" />
 
 <br/>
 
