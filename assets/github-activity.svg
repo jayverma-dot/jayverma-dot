@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="155" viewBox="0 0 930 155" role="img" aria-label="Contribution summary pending initial refresh">
+<rect x="1" y="1" width="928" height="153" rx="15" fill="#0c1422" stroke="#31485d"/>
+<text x="26" y="39" font-family="monospace" font-size="15" fill="#65ead3">GITHUB ACTIVITY · LAST 365 DAYS</text>
+<text x="26" y="81" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#edf3fc">Activity dashboard is ready to connect.</text>
+<text x="26" y="113" font-family="system-ui,sans-serif" font-size="15" fill="#a5b3c8">Run the profile workflow to load genuine contribution counts, active days, streaks and public repositories.</text>
+</svg>
